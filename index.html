@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Events Assignment</title>
+
+    <style>
+        img {
+            width: 120px;
+            height: 150px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+    </style>
+
+</head>
+<body>
+
+<!-- 1. Alert on Link -->
+<h2>1. Alert on Link</h2>
+<a href="#" onclick="showAlert()">Click Me</a>
+
+<hr>
+
+<!-- 2. Mobile Images -->
+<h2>2. Mobile Images</h2>
+
+<img src="img1.jpg" onclick="showMsg()" />
+<img src="img2.jpg" onclick="showMsg()" />
+<img src="img3.jpg" onclick="showMsg()" />
+
+<hr>
+
+<!-- 3. Student Table -->
+<h2>3. Student Table</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+    <th>Name</th>
+    <th>Action</th>
+</tr>
+
+<tr>
+    <td>Ali</td>
+    <td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+<tr>
+    <td>Ahmed</td>
+    <td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+<tr>
+    <td>Mark</td>
+    <td><button onclick="deleteRow(this)">Delete</button></td>
+</tr>
+
+</table>
+
+<hr>
+
+<!-- 4. Image Hover -->
+<h2>4. Image Hover</h2>
+
+<img id="myImg" 
+     src="img1.jpg"
+     onmouseover="changeImg()" 
+     onmouseout="resetImg()" />
+
+<hr>
+
+<!-- 5. Counter -->
+<h2>5. Counter</h2>
+
+<h3 id="count">0</h3>
+
+<button onclick="increase()">Increase</button>
+<button onclick="decrease()">Decrease</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
